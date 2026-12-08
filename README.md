@@ -1,15 +1,19 @@
 # Galleria Expressive — Homebrew tap
 
 ```sh
+brew tap ARYAN007H/tap
+brew trust ARYAN007H/tap      # Homebrew requires trusting third-party taps
+brew install --cask galleria
+```
+
+Or in one line:
+
+```sh
 brew install --cask ARYAN007H/tap/galleria
 ```
 
-or tap first:
-
-```sh
-brew tap ARYAN007H/tap
-brew install --cask galleria
-```
+Homebrew will ask you to trust the tap on the first install; run
+`brew trust ARYAN007H/tap` if it does.
 
 Requires macOS 14 or later; installs the arm64 or x64 DMG for your Mac.
 Upstream: <https://github.com/ARYAN007H/galleria>.
